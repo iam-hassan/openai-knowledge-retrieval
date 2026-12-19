@@ -1,3 +1,8 @@
+<!-- curated-import -->
+> **Curated import:** Originally created by [@openai](https://github.com/openai) in [openai/openai-knowledge-retrieval](https://github.com/openai/openai-knowledge-retrieval). Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # OpenAI Knowledge Retrieval
 
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
